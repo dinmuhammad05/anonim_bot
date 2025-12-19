@@ -1,0 +1,21 @@
+{
+  "admins": [],
+  "lastRequestId": 3,
+  "activeRequests": {
+    "3": {
+      "userId": "6797825387",
+      "lang": "uz"
+    }
+  },
+  "aboutText": {
+    "uz": "Matn",
+    "tj": "Matn"
+  },
+  "contactText": {
+    "uz": "Matn",
+    "tj": "Matn"
+  },
+  "userLanguages": {
+    "8100403454": "tj"
+  }
+}
