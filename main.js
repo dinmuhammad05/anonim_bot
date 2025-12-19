@@ -7,7 +7,7 @@ import dns from 'node:dns';
 dns.setDefaultResultOrder('ipv4first');
 
 const bot = new TelegramBot(config.TOKEN, {
-    polling: { interval: 500, autoStart: true, params: { timeout: 50 } },
+    polling: { interval: 200, autoStart: true, params: { timeout: 50 } },
 });
 
 const SUPER_ADMIN = String(config.ADMIN_ID);
